@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Car Racing Mini Game | Computer Graphics Project</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="game-shell">
+    <section class="title-card">
+      <p class="course">Computer Graphics & Image Processing</p>
+      <h1>Car Racing Mini Game</h1>
+      <p class="subtitle">Project No. 01 | Team: 2 Persons | Mobile Friendly</p>
+    </section>
+
+    <section class="hud">
+      <div><span>Score</span><strong id="score">0</strong></div>
+      <div><span>Best</span><strong id="bestScore">0</strong></div>
+      <div><span>Speed</span><strong id="speed">1x</strong></div>
+    </section>
+
+    <section class="game-area">
+      <canvas id="gameCanvas" width="480" height="720" aria-label="Car racing game canvas"></canvas>
+
+      <div id="startPanel" class="panel">
+        <h2>Ready to Race?</h2>
+        <p>Avoid opponent cars, survive longer, and increase your score.</p>
+        <button id="startBtn" class="primary-btn">Start Game</button>
+        <p class="hint">Desktop: Arrow / A-D keys &nbsp; | &nbsp; Mobile: swipe or buttons</p>
+      </div>
+
+      <div id="gameOverPanel" class="panel hidden">
+        <h2>Game Over</h2>
+        <p id="finalScore">Your score: 0</p>
+        <button id="restartBtn" class="primary-btn">Restart Game</button>
+      </div>
+    </section>
+
+    <section class="mobile-controls" aria-label="Mobile touch controls">
+      <button id="leftBtn" class="control-btn">◀ Left</button>
+      <button id="pauseBtn" class="control-btn secondary">Pause</button>
+      <button id="rightBtn" class="control-btn">Right ▶</button>
+    </section>
+
+    <footer>
+      <p>Graphics concepts: 2D Drawing, Translation, Animation, Collision Detection, Keyboard & Touch Interaction.</p>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

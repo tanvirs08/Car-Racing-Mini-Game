@@ -1,0 +1,7 @@
+Project No. 01
+Project Title: Develop a Mini Game Project
+Game Name: Car Racing Mini Game
+Team Size: 2 Persons
+Platform: Web Browser, Desktop and Mobile Friendly
+Main File: index.html
+Report File: Project_01_Report_Car_Racing_Mini_Game.docx
